@@ -51,3 +51,22 @@ Source material is drawn from Hafizur Rahman Chowdhury's portfolio. Project imag
 - ORCID: https://orcid.org/0009-0004-8128-5737
 
 Educational and portfolio project. Not a medical device and not for clinical use.
+
+## Block diagram
+
+```mermaid
+flowchart LR
+ Flex[5 flex sensors, input glove] --> Uno[Arduino Uno]
+ Uno -->|Bluetooth| App[App control]
+ Uno --> M[5 finger motors, rehab glove]
+```
+
+Diagram drawn from the components documented above. It is a system block diagram, not a wiring schematic.
+
+## Arduino code
+
+- `arduino/smart_glove_example.ino`: example reconstruction sketch showing the documented flow. It is not the original project code, and pin numbers are examples.
+
+## Hardware and circuit images
+
+The project image is in `cover.png` at the top of this README, shown whole. Local source note: glove_hw.jpg, glove_circuit.jpg, glove_3d.jpg in portfolio assets. Separate binary photo files cannot be pushed through the current GitHub connector text route, so no photo is fabricated here.
